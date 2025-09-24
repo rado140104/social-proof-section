@@ -1,0 +1,134 @@
+:root {
+  /* Primary */
+  --color-very-dark-magenta: hsl(300, 43%, 22%);
+  --color-soft-pink: hsl(333, 80%, 67%);
+
+  /* Neutral */
+  --color-dark-grayish-magenta: hsl(303, 10%, 53%);
+  --color-light-grayish-magenta: hsl(300, 24%, 96%);
+  --color-white: hsl(0, 0%, 100%);
+}
+:root {
+  --font-primary: 'League Spartan', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: 'League Spartan', sans-serif;
+  font-size: 15px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+}
+  
+h1 {
+  width: 400px;
+ font-size: 50px;
+ color: var(--color-very-dark-magenta);
+}
+.header-info {
+  color: #897e88;
+  font-size: 20px;
+  width: 450px;
+}
+.section-star {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  background-color:var(--color-light-grayish-magenta);
+  color: var(--color-very-dark-magenta);
+  margin-bottom: 10px;
+  padding: 2px;
+  padding-left: 8px;
+  width: 300px;
+  border-radius: 10px;
+  
+}
+.section-star img {
+  margin-right: 8px;
+}
+.flex {
+  max-width: 500px;
+  display: flex;
+}
+.flex2 {
+  display: flex;
+  flex-direction: column;
+}
+.card {
+  width: 250px;
+  height: 200px;
+  padding: 10px;
+  border-radius: 10px ;
+  background-color: var(--color-very-dark-magenta);
+}
+.card img {
+  width: 60x;
+  border-radius: 50%;
+}
+.name-opinion {
+  color: white;
+}
+.under-name{
+  color: var(--color-soft-pink);
+}
+.flex-card {
+  display: flex;
+  gap: 20px;
+}
+.icon-name {
+  display: flex;
+}
+.texts-under {
+  margin-left: 10px;
+}
+.attribution {
+  margin-top: 10px;
+}
+.card:nth-child(2) {
+  margin-top: 20px;
+   /* druhá karta */
+}
+
+.card:nth-child(3) {
+  margin-top: 40px; /* třetí karta */
+}
+@media (max-width: 768px) {
+  body {
+    width: 95%;           /* tělo se přizpůsobí šířce obrazovky */
+    height: auto;         /* výška se automaticky přizpůsobí obsahu */
+    font-size: 14px;      /* menší font pro malé obrazovky */
+    align-items: flex-start; /* lépe zarovná obsah */
+    padding: 0 10px;      /* trochu prostoru z boků */
+  }
+
+  h1 {
+    font-size: 28px;      /* menší nadpis */
+    width: 100%;          /* přizpůsobí se šířce kontejneru */
+  }
+
+  .header-info {
+    font-size: 16px;      /* menší text */
+    width: 100%;          /* přizpůsobí se šířce */
+  }
+
+  .flex, .flex-card {
+    flex-direction: column; /* karty a sekce pod sebe */
+    width: 100%;
+    gap: 15px;              /* stejné mezery mezi bloky */
+  }
+
+  .card {
+    width: 100%;       /* karty se roztáhnou na šířku kontejneru */
+    height: auto;      /* výška se přizpůsobí obsahu */
+    padding: 8px;
+  }
+
+  .section-star {
+    width: 100%;       /* stejné pro sekce s hvězdičkami */
+  }
+}
+  
